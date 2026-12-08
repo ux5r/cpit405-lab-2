@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPIT-405 lab 2</title>
+  <style>
+    :root { color-scheme: light; font: 100%/1.6 system-ui, sans-serif; color: #1c302c; background: #f4f6f1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { background: #143d33; color: white; padding: 1rem max(5vw, calc((100vw - 64rem) / 2)); }
+    header a { color: #fff; }
+    main { width: min(90%, 64rem); margin: 2.5rem auto 4rem; }
+    section { background: white; padding: clamp(1rem, 3vw, 2rem); border: 1px solid #cbd8ce; border-radius: .6rem; margin: 1rem 0; }
+    h1, h2, h3 { line-height: 1.18; color: #123e32; }
+    h1 { font: 600 clamp(2.15rem, 6vw, 3.7rem)/1.1 Georgia, serif; margin: 0 0 1rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.1rem; }
+    p { max-width: 72ch; }
+    a { color: #155e4b; }
+    :focus-visible { outline: 3px solid #b35314; outline-offset: 3px; }
+    hr { border: 0; border-top: 1px solid #cbd8ce; margin: 1rem 0; }
+    .intro { display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: center; }
+    .intro img { display: block; width: 85px; height: auto; }
+    .room { color: #12634b; }
+    .columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+    dt, label { font-weight: 650; }
+    dd { margin: 0 0 .65rem; }
+    table { width: 100%; border-collapse: collapse; }
+    caption { text-align: left; margin-bottom: .6rem; }
+    th, td { border: 1px solid #bccdc3; padding: .55rem; text-align: left; }
+    th { background: #e9f1e9; }
+    form { display: grid; max-width: 24rem; gap: .4rem; }
+    input { font: inherit; border-radius: .35rem; padding: .45rem .65rem; }
+    input:not([type="submit"]) { width: 100%; border: 1px solid #789186; margin-bottom: .5rem; }
+    input[type="submit"] { justify-self: start; background: #155e4b; color: white; border: 0; padding-inline: 1.3rem; cursor: pointer; }
+    @media (max-width: 32rem) { .intro { grid-template-columns: 1fr; gap: .5rem; } .intro img { width: 60px; } }
+  </style>
+</head>
+<body>
+  <header><a href="https://cpit405.gitlab.io">CPIT-405 course website</a></header>
+  <main>
+    <div class="intro">
+      <div>
+        <h1>Lab 2: HTML</h1>
+        <p>Our student web club is planning a series of workshops. Each meeting pairs a short demonstration with time to build something together.</p>
+        <hr>
+        <p>Use the schedule below to find a session, then check the preparation list before you arrive.</p>
+      </div>
+      <a href="https://www.kau.edu.sa/"><img src="kau.png" width="301" height="383" alt="King Abdulaziz University homepage"></a>
+    </div>
+
+    <section aria-labelledby="schedule">
+      <h2 id="schedule">Workshop schedule</h2>
+      <p>In our 1<sup>st</sup> meeting, <strong>HTML</strong> is the focus. Bring <em>one page idea</em> to <span class="room">room R<sub>1</sub></span>.</p>
+      <p>For the 2<sup>nd</sup> session, bring a <strong>draft form</strong> to <span class="room">room R<sub>2</sub></span>. We will test it using <em>only a keyboard</em>.</p>
+      <p>The 3<sup>rd</sup> workshop meets in <span class="room">room R<sub>3</sub></span>. Use <strong>CSS</strong> to make your form <em>easier to scan</em>.</p>
+      <p>At the 4<sup>th</sup> meeting, teams in <span class="room">room R<sub>1</sub></span> will swap pages. Give your partner <strong>one suggestion</strong> and explain <em>why it helps</em>.</p>
+      <p>For our 5<sup>th</sup> session in <span class="room">room R<sub>2</sub></span>, prepare a <strong>live demo</strong>. Show the group <em>one change you made after testing</em>.</p>
+    </section>
+
+    <section aria-labelledby="headings">
+      <h1 id="headings">Heading elements</h1>
+      <h2>Summary</h2>
+      <p>Headings turn a long meeting agenda into sections that readers can navigate.</p>
+      <h2>Examples</h2>
+      <h3>Example 1</h3>
+      <p>A workshop title can be the main heading, with preparation and activities as sections underneath.</p>
+      <h3>Example 2</h3>
+      <p>Within the activities section, give each exercise its own lower-level heading.</p>
+      <h2>See also</h2>
+      <p><a href="#checklists">View the meeting checklists</a> for an example of grouping related information.</p>
+    </section>
+
+    <section id="checklists">
+      <h2>Meeting checklists</h2>
+      <div class="columns">
+        <div><h3>Meeting order</h3><ol><li>Review the agenda</li><li>Build a practice page</li><li>Share feedback</li></ol></div>
+        <div><h3>What to bring</h3><ul><li>Laptop</li><li>Charger</li><li>Notebook</li></ul></div>
+        <div><h3>Meeting roles</h3><dl><dt>Facilitator</dt><dd>Guides the discussion.</dd><dt>Recorder</dt><dd>Writes down decisions.</dd></dl></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Web technologies</h2>
+      <table>
+        <caption>Topics for future workshops</caption>
+        <thead><tr><th scope="col">Basics</th><th scope="col">Front-end Frameworks</th><th scope="col">Server-side frameworks</th></tr></thead>
+        <tbody>
+          <tr><td>HTML</td><td>React</td><td>Spring</td></tr>
+          <tr><td>CSS</td><td>Angular</td><td>Django</td></tr>
+          <tr><td>JS</td><td>Vue</td><td>Laravel</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Practice login</h2>
+      <p>Use made-up details to try the form.</p>
+      <form id="login-form" method="post" autocomplete="off">
+        <label for="login">Login</label>
+        <input type="text" id="login" name="login" required>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+        <input type="submit" value="Log in" id="submit-login" disabled>
+        <output id="result" role="status"></output>
+      </form>
+      <noscript>Enable JavaScript to try the practice form.</noscript>
+    </section>
+  </main>
+  <script>
+    const form = document.getElementById('login-form');
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      form.reset();
+      document.getElementById('result').textContent = 'Practice form submitted. Your entries have been cleared.';
+    });
+    document.getElementById('submit-login').disabled = false;
+  </script>
+</body>
+</html>
